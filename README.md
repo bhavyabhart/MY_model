@@ -21,8 +21,8 @@ Image → 5 Fold Models → DBSCAN Clustering → Weighted Average → Angle Out
 ## Setup (run once)
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO
-cd YOUR_REPO
+git clone https://github.com/bhavyabhart/MY_model
+cd MY_model
 pip install -r requirements.txt
 ```
 
@@ -49,6 +49,9 @@ python predict.py --image your_image.png --conf 0.3 --min_votes 2
 
 > **Weights download automatically** on first run (~50MB zip).
 > After that they are cached in the `weights/` folder.
+> If Automatic Download fails, Download the zip manually from the Releases page, then:
+> Unzip tube_lid_weights.zip
+> Place all .pt files into a folder named weights/ in the project root
 
 ---
 
