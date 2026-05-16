@@ -24,7 +24,7 @@ from sklearn.cluster import DBSCAN
 # CONFIG  —  replace with your actual GitHub release URL after uploading
 # ─────────────────────────────────────────────────────────────────────────────
 WEIGHTS_URL = (
-    "https://github.com/YOUR_USERNAME/YOUR_REPO"
+    "https://github.com/bhavyabhart/MY_model"
     "/releases/download/v1.0/tube_lid_weights.zip"
 )
 WEIGHTS_DIR = "weights"   # local folder where .pt files are stored
